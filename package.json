@@ -1,1 +1,12 @@
-{"name":"cryptopay-v2","version":"0.2.0","private":true,"scripts":{"start":"node --env-file=.env server.js","test":"node --test verify.test.js"},"engines":{"node":">=22.13"}}
+{
+  "name": "cryptopay",
+  "version": "3.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "test": "node --test verify.test.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
